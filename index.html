@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><title>La ruleta de los regalos</title>
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;700&family=Londrina+Solid:wght@900&display=swap">
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100svh;background:linear-gradient(#0b3c49,#2b7d84);color:#fff;font:17px/1.4 Figtree,system-ui,sans-serif;text-align:center;padding:18px 16px 24px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;overflow-x:hidden}
+h1,#res{font:900 clamp(28px,7.6vw,46px)/1.05 "Londrina Solid",Impact,sans-serif;margin:0}
+p{margin:0}#res{min-height:1.05em}
+svg{width:min(100%,58svh,520px);display:block}
+#disc{transform-origin:0 0;transition:transform 6.5s cubic-bezier(.12,.72,.12,1)}
+#disc text{font:900 12.5px "Londrina Solid",Impact,sans-serif}
+div{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+button{font:700 17px Figtree,sans-serif;min-height:48px;padding:0 20px;border-radius:8px;border:0;background:#b8261f;color:#fff;cursor:pointer}
+button.alt{background:#fff;color:#10313a}button:disabled{opacity:.55}[hidden]{display:none}
+</style></head><body>
+<h1>La ruleta de los regalos</h1>
+<p id="sub">¿Quién abre primero? Que decida la suerte.</p>
+<svg viewBox="-110 -112 220 222" role="img" aria-label="Ruleta con los nombres de la familia"><circle r="107" fill="#7b2019"/><g id="disc"></g><circle r="17" fill="#fff"/><circle r="9" fill="#b8261f"/><path d="M-10-112h20L0-88Z" fill="#fff" stroke="#10313a" stroke-width="2" stroke-linejoin="round"/></svg>
+<p id="res" role="status"></p>
+<div><button id="spin">Girar la ruleta</button><button id="play" hidden>Empezar el juego</button></div>
+<script>
+const $=i=>document.getElementById(i),WIN='Alejandro';
+const N=['Marina','Fátima','Julio Junior','Gema','Alejandro','María José','Rafa','Fátima Junior','Alba','Julio','Cristina'],ST=360/N.length;
+const pt=a=>{const t=(a-90)*Math.PI/180;return (102*Math.cos(t)).toFixed(2)+' '+(102*Math.sin(t)).toFixed(2)};
+const F=[['#b8261f','#fff'],['#ffd267','#10313a'],['#0e6a5c','#fff'],['#f6fbf9','#10313a']];
+$('disc').innerHTML=N.map((n,i)=>`<path d="M0 0L${pt(i*ST)}A102 102 0 0 1 ${pt((i+1)*ST)}Z" fill="${F[i%4][0]}"/><text transform="rotate(${(i+.5)*ST}) translate(0 -87) rotate(90)" dy="4.3" fill="${F[i%4][1]}" style="font-size:${n.length>11?10.5:12.5}px">${n}</text>`).join('');
+let turns=0;
+$('spin').onclick=()=>{
+$('spin').disabled=true;$('play').hidden=true;$('res').textContent='';$('sub').textContent='Girando…';
+turns+=7+Math.floor(Math.random()*3);
+$('disc').style.transform=`rotate(${turns*360-(N.indexOf(WIN)+.5)*ST+(Math.random()-.5)*ST*.76}deg)`;
+setTimeout(()=>{$('spin').disabled=false;$('spin').textContent='Girar otra vez';$('spin').className='alt';$('sub').textContent='La suerte ha hablado.';$('res').textContent='¡Le toca a '+WIN+'!';$('play').hidden=false},6700)};
+$('play').onclick=()=>{try{localStorage.removeItem('nochebuena-v2')}catch(e){}location.href='juego.html'};
+</script></body></html>
