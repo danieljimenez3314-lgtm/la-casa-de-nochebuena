@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><title>El garaje en Nochebuena</title>
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Londrina+Solid:wght@400;900&display=swap">
+<style>
+:root{color-scheme:light;--snow:#f6fbf9;--ink:#10313a;--red:#b8261f;--sky:#0b3c49;--sun:#ffd267}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--snow);color:var(--ink);font:16px/1.4 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font:900 clamp(27px,min(7.6vw,4.6svh),46px)/1.05 "Londrina Solid",Impact,sans-serif;margin:0;text-wrap:balance}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+.scene{background:linear-gradient(#0b3c49,#2b7d84);overflow:hidden;color:#fff;text-align:center;padding-top:10px}
+.scene h1{padding:0 16px;font-size:clamp(22px,3.6svh,40px)}
+.scene svg{display:block;height:clamp(136px,24svh,380px);max-width:100%;margin:2px auto 0;transition:height .8s;overflow:visible}
+.w{cursor:pointer}.w .pic{opacity:0;transition:opacity .8s}.w .gl{fill:#123038;transition:fill .8s}
+.w.on .gl{fill:var(--sun)}.w.on .pic{opacity:1}
+.beam{opacity:0;transition:opacity .8s}.on+.beam{opacity:.55}
+.w.now .gl{animation:p 1.8s infinite alternate ease-in-out}@keyframes p{to{fill:#5d6a4a}}
+#door{transition:transform 3s 1s ease-in-out}.win #door{transform:translateY(-84px)}
+#lamps{opacity:0;transition:opacity .4s 4s}.win #lamps{opacity:1}
+.bulb{fill:#24454c}.win .bulb{fill:var(--c);animation:t 1s infinite alternate}.win .bulb:nth-child(even){animation-delay:.5s}@keyframes t{to{opacity:.45}}
+.fl{fill:#fff;animation:f linear infinite}@keyframes f{from{transform:translateY(-140px)}to{transform:translateY(300px)}}
+.shake{animation:s .4s}@keyframes s{25%{transform:translateX(-7px)}50%{transform:translateX(6px)}75%{transform:translateX(-3px)}}
+.win svg{height:clamp(200px,42svh,460px)}
+</style>
+<header class="scene" id="scene"><h1>El garaje en Nochebuena</h1>
+<svg viewBox="0 0 400 290" role="img" aria-label="Una casa nevada de noche. Con cada acertijo se enciende una ventana.">
+<defs><clipPath id="g"><rect x="266" y="190" width="108" height="82"/></clipPath><linearGradient id="d" x2="0" y2="1"><stop stop-color="#e9f1f0"/><stop offset="1" stop-color="#b9cfd0"/></linearGradient></defs>
+<g id="snow"></g>
+<circle cx="348" cy="42" r="19" fill="#fff3cf"/><circle cx="340" cy="37" r="17" fill="#17515c"/>
+<path d="M-900 250Q-500 170-160 232T120 214T420 206T800 222T1300 240V300H-900Z" fill="#8fbcbd"/>
+<path d="M-900 262H1300V300H-900Z" fill="#f6fbf9"/>
+<path d="M8 262l18-46h-9l16-34h-8l15-34 15 34h-8l16 34h-9l18 46Z" transform="translate(-34 0)" fill="#0e5a4e"/>
+<path d="M26 130l-9 20q9 6 18 0Z" transform="translate(-20 -1)" fill="#f6fbf9"/>
+<!-- casa -->
+<path d="M26 120H252V270H26Z" fill="#b8392d"/><path d="M216 120H252V270H216Z" fill="#94291f"/>
+<path d="M139 28L262 128H16Z" fill="#a8322a"/>
+<path d="M195 40h24v52l-24-20Z" fill="#7b2019"/><path d="M191 34q16-9 32 0v9h-32Z" fill="#f6fbf9"/>
+<path d="M139 16L276 126q3 10-8 9L139 38 12 135q-12 2-9-9Z" fill="#f6fbf9"/><path d="M139 38L268 135l-10 0L139 46 22 135H12Z" fill="#c3dcdb"/>
+<path d="M250 172H388V270H250Z" fill="#a8322a"/><path d="M243 162q75-14 153 0 6 14-6 16H250q-12-2-7-16Z" fill="#f6fbf9"/><path d="M249 178H391l-4 5H253Z" fill="#7b2019"/>
+<!-- cochera -->
+<rect x="261" y="185" width="118" height="86" fill="#fff"/><rect x="266" y="190" width="108" height="82" fill="#fff0c2"/>
+<g clip-path="url(#g)">
+ <path d="M266 260h108v14H266Z" fill="#c9b37c"/>
+ <ellipse cx="320" cy="267" rx="46" ry="4" fill="#7f7048"/>
+ <path d="M282 252h15v15h-15ZM343 252h15v15h-15Z" fill="#1b2326"/>
+ <path d="M292 224q5-20 11-22 17-3 34 0 6 2 11 22Z" fill="#20292c"/><path d="M296 223q5-16 9-18 15-2 30 0 4 2 9 18Z" fill="#51717a"/><path d="M308 205l-6 18h9l6-19Z" fill="#7f9da4"/>
+ <path d="M282 225l-7-5q-4 0-3 5l8 3ZM358 225l7-5q4 0 3 5l-8 3Z" fill="#fff"/>
+ <path d="M278 238q1-12 13-15 29-4 58 0 12 3 13 15l-1 20q-1 4-6 4H285q-5 0-6-4Z" fill="#fff"/>
+ <path d="M279 249h82l-1 9q-1 4-5 4H285q-5 0-5-4Z" fill="#d5dfdf"/>
+ <path d="M282 233q38 5 76 0l-3 10q-35 3-70 0Z" fill="#20292c"/>
+ <path d="M302 252h36v7h-36Z" fill="#20292c"/><rect x="309" y="247" width="22" height="5" rx="1" fill="#fff" stroke="#97a5a6" stroke-width=".6"/>
+ <path d="M284 235l14 2-1 4-11-1ZM356 235l-14 2 1 4 11-1Z" fill="#fffbe6"/>
+ <!-- lazo -->
+ <path d="M320 205q-16-13-17-2t17 2q16-13 17-2t-17 2l-8 13M320 205l8 13" fill="none" stroke="#b8261f" stroke-width="4" stroke-linejoin="round"/>
+ <g id="door"><rect x="266" y="190" width="108" height="84" fill="url(#d)"/><path d="M266 210h108M266 230h108M266 250h108" stroke="#8fabad" stroke-width="1.5"/><rect x="311" y="258" width="18" height="4" rx="2" fill="#5d7a7d"/></g>
+</g>
+<g id="lamps"><path d="M286 240L240 290H312ZM354 240L328 290H400Z" fill="#fff2a8" opacity=".55"/><circle cx="291" cy="238" r="5" fill="#fff7c9"/><circle cx="349" cy="238" r="5" fill="#fff7c9"/></g>
+<!-- puerta -->
+<path d="M118 206q21-14 42 0v64h-42Z" fill="#fff"/><path d="M122 209q17-10 34 0v61h-34Z" fill="#0e5a4e"/><circle cx="139" cy="226" r="8" fill="none" stroke="#7fae5a" stroke-width="5"/><path d="M139 233l-5 6 5-2 5 2Z" fill="#e23b30"/><circle cx="151" cy="245" r="2" fill="#ffd267"/>
+<g id="wins"></g>
+<g id="bulbs"></g>
+<path d="M20 270q60-9 120-3t116-2 144 5v22H20Z" fill="#f6fbf9"/>
+</svg></header>
+<style>
+main{max-width:600px;margin:auto;padding:6px 18px 8px}
+.bar{display:flex;align-items:center;gap:12px;margin:0 0 10px}.bar:has(#tiles[hidden]){display:none}
+.left{margin:0;font-size:14px;line-height:1.25;font-weight:600;color:#2d6169}
+.poem{margin:8px 0 12px;padding:0;list-style:none;font-size:17px;line-height:1.36}.poem li+li{margin-top:5px}
+label{display:block;font-weight:700;margin-bottom:4px}
+.row{display:flex;gap:8px}
+input{flex:1;font:600 18px Figtree,sans-serif;color:var(--ink);background:#fff;border:2px solid var(--ink);border-radius:8px;padding:0 14px;min-height:48px}
+button{font:700 17px Figtree,sans-serif;min-height:48px;padding:0 20px;border-radius:8px;border:0;background:var(--red);color:#fff;cursor:pointer}
+button.b{background:none;color:var(--ink);text-decoration:underline;text-underline-offset:4px;padding:0;min-height:44px}
+:focus-visible{outline:3px solid #1b8a94;outline-offset:2px}h2:focus{outline:0}
+#tiles{display:flex;gap:5px;flex:none}#tiles span{width:36px;height:40px;display:grid;place-items:center;border-radius:6px;border:2px dashed #7fa9ab;font:900 26px/1 "Londrina Solid",Impact,sans-serif}#tiles span.y{border:0;background:var(--sun);box-shadow:inset 0 -4px #e0a92f}
+#msg:empty{display:none}#msg{margin:6px 0 0;font-size:15px;font-weight:600;color:var(--red)}
+.hint{margin:4px 0 0;padding:8px 12px;font-size:15px;background:#d5ebe8;border-radius:8px}
+.sign{margin:8px 0 0;padding:9px 12px 12px;background:#8a4b2a;color:#fff;font:400 clamp(14px,4.3vw,18px)/1.15 "Londrina Solid",Impact,sans-serif;text-align:center;border-radius:5px;box-shadow:inset 0 -5px #6d381d;text-wrap:balance}
+.ord{display:flex;gap:8px;margin:14px 0 16px;padding:0;border:0}
+.ord button{flex:1;max-width:76px;height:72px;padding:0;color:var(--ink);background:var(--sun);box-shadow:inset 0 -6px #e0a92f;font:900 42px/1 "Londrina Solid",Impact,sans-serif;touch-action:none;user-select:none;-webkit-user-select:none}
+.ord .sel{outline:4px solid var(--red);outline-offset:1px}.ord .drag{position:relative;z-index:2;pointer-events:none}
+footer{padding:0 18px 10px;text-align:center}footer button.b{font-size:14px;font-weight:600}
+</style>
+<main><div class="bar"><div id="tiles" role="img"></div><p class="left" id="left" aria-live="polite"></p></div><div id="stage"></div>
+<p class="sign" id="sign">«No se puede llegar antes allí sin pasar antes por aquí»</p></main>
+<footer><button class="b" id="reset">Empezar de cero</button></footer>
+<script>{
+const P=[
+{t:'Cuatro casas, ningún vecino',p:['Tengo cuatro casas de colores y en ninguna se vive tranquilo.','Con un cinco sales a la calle; si te pillan, vuelves a empezar.','Me como una, cuento veinte y no engordo ni un gramo.'],q:'¿Qué soy?',ok:/parch/,near:/dado|ficha|tablero|juego/,nm:'Vas bien, pero dime qué juego.',
+ h:['En mi mesa se han roto más amistades que en ninguna.','Rojo, azul, verde y amarillo. Y un cubilete.'],
+ f:'¡El parchís!',go:'Ve a buscarlo y mira bien: hay un papel escondido con una letra clave.',code:'k'},
+{t:'Tu mejor retrato',p:['Estoy en una puerta y no soy una corona de Navidad.','Mi protagonista es un muñeco con mucha prisa que no ha llegado a tiempo.','Es una recreación tuya, Alejandro, cinco minutos después de comer.'],q:'¿Dónde estoy?',ok:/cartel|letrero|bano|\bwc\b|vater|water|retrete|aseo|servicio|lavabo/,near:/puerta|muneco|caca/,nm:'Casi. ¿A qué sitio se iba corriendo ese muñeco?',
+ h:['Piensa a dónde vas tú cinco minutos después de comer.','Dos letras: la primera es W.'],
+ f:'¡El cartel del WC!',go:'Corre, que tú sabes ir rápido. La siguiente letra clave está junto al muñeco.',code:'a'},
+{t:'La revancha pendiente',p:['Para jugar conmigo había que levantarse del sofá y atarse la correa a la muñeca.','Montabas torneos como si fueran unas Olimpiadas.','Y el final ya lo sabíamos todos: siempre perdías con Saburo.'],q:'¿Qué soy?',ok:/\bwii\b|\bwi\b|nintendo/,near:/consola|mando|tenis|bolos|boxeo|play|tele/,nm:'Caliente. ¿Qué consola era?',
+ h:['Tenis, bolos, boxeo… y agujetas al día siguiente.','Tres letras, y dos son la misma.'],
+ f:'¡La Wii!',go:'Saburo te espera. Busca por la consola la letra clave que te ha dejado.',code:'m'},
+{t:'Por si ha salido algo nuevo',p:['Vienes a verme sin hambre, solo porque te aburres.','Me abres, te quedas mirando, no coges nada y me cierras.','A los cinco minutos vuelves, por si ha aparecido algo.'],q:'¿Qué soy?',ok:/frigo|nevera|refrigerador/,near:/cocina|despensa|armario|congelador/,nm:'Estás muy cerca. ¿Qué abres siempre allí?',
+ h:['Cuando me abres se me enciende la luz.','Soy lo más frío de la cocina.'],
+ f:'¡El frigo!',go:'Esta visita sí que tiene premio: hay una letra clave esperándote. Cierra al salir.',code:'o'},
+{t:'Lo que un padre no olvida',p:['Tengo cuatro ruedas, muchos años y un cable que me unía a las manos de tu padre.','Fui su tesoro hasta que un niño llamado Alejandro quiso jugar conmigo… y me rompió.','Él te lo perdona todo, pero esto te lo tendrá en cuenta siempre.'],q:'Último acertijo. ¿Qué soy?',ok:/teledirig|radio ?control|\brc\b|juguete|control remoto|a distancia|coche.*(cable|padre|papa|antiguo|viejo)/,near:/coche|carro|\bauto|mando/,nm:'¡Muy caliente! Pero ¿cómo se manejaba ese coche?',
+ h:['Pregúntale a tu padre qué le rompiste de chico. Seguro que se acuerda.','Soy un coche de juguete, y se me manejaba con un mando.'],
+ f:'¡El coche teledirigido!',go:'Búscalo y, esta vez, trátalo con cariño. Lleva la última letra clave y algo más. Eso guárdatelo, que lo vas a necesitar.',code:'k'}];
+const PIC=[
+'<path d="M-17-17h34v34h-34Z" fill="#fff"/><path d="M-17-17h13v13h-13Z" fill="#d8322a"/><path d="M4-17h13v13H4Z" fill="#1f6fb5"/><path d="M-17 4h13v13h-13Z" fill="#2f9150"/><path d="M4 4h13v13H4Z" fill="#f0a400"/><path d="M-4-4h8v8h-8Z" fill="#10313a"/>',
+'<rect x="-19" y="-20" width="38" height="40" rx="3" fill="#1f6fb5"/><g fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M1-7L-4 4l8 4-3 8M-4 4l-5 5-5-2M0-6l8 4 4-4M0-5l-8 2-2 6"/></g><circle cx="4" cy="-13" r="4" fill="#fff"/><path d="M-15 17q-2-4 2-4 1-4 4-1 4 0 2 5Z" fill="#7a4524"/>',
+'<g transform="rotate(18)"><rect x="-7" y="-21" width="14" height="42" rx="3" fill="#fff"/><path d="M-1.500-17h3v3h3v3h-3v3h-3v-3h-3v-3h3Z" fill="#7d9598"/><circle cy="-2" r="3.500" fill="#b9cfd0"/><circle cy="10" r="1.800" fill="#7d9598"/><circle cy="15" r="1.800" fill="#7d9598"/></g>',
+'<rect x="-12" y="-21" width="24" height="42" rx="2" fill="#fff"/><path d="M5-21h5q2 0 2 2v38q0 2-2 2H5Z" fill="#cfdede"/><path d="M-12-7h24" stroke="#7d9598" stroke-width="1.500"/><path d="M-8-16v6M-8-3v10" stroke="#10313a" stroke-width="2" stroke-linecap="round"/>',
+'<path d="M7-1V-13" stroke="#10313a" stroke-width="1.500"/><circle cx="7" cy="-13" r="2" fill="#d8322a"/><path d="M-14 5q0-5 6-5l4-5h7l4 5q7 0 7 6H-14Z" fill="#d8322a"/><circle cx="-7" cy="7" r="4" fill="#10313a"/><circle cx="7" cy="7" r="4" fill="#10313a"/>'];
+const POS=[[72,234],[206,234],[72,163],[206,163],[139,92]];
+const $=i=>document.getElementById(i),KEY='nochebuena-v2';
+const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9 ]/g,' ').replace(/\s+/g,' ').trim();
+let S={s:-1,f:0,h:0};
+try{const o=JSON.parse(localStorage.getItem(KEY));if(o&&o.s>=-1&&o.s<=6)S=o}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+
+$('wins').innerHTML=POS.map(([x,y],i)=>i<4
+?`<g class="w" data-i="${i}" transform="translate(${x} ${y})"><rect x="-32" y="-28" width="64" height="55" fill="#fff"/><rect class="gl" x="-28" y="-24" width="56" height="47"/><g class="pic">${PIC[i]}</g><path d="M-35 25q35-7 70 0v5h-70Z" fill="#f6fbf9"/></g>`+(i<2?`<path class="beam" d="M${x-28} 268h56l16 24h-88Z" fill="#ffd267"/>`:'<g></g>')
+:`<g class="w" data-i="4" transform="translate(${x} ${y})"><circle r="25" fill="#fff"/><circle class="gl" r="21"/><g class="pic">${PIC[4]}</g></g>`).join('');
+const C=['#ff4a3d','#ffd267','#5fd08a','#6fc3ff'];
+$('bulbs').innerHTML=Array.from({length:19},(_,i)=>{const u=i/18,x=14+u*250,y=135-97*(1-Math.abs(u*2-1))+5+(i%2)*3;return`<circle class="bulb" cx="${x}" cy="${y}" r="3.400" style="--c:${C[i%4]}"/>`}).join('');
+$('snow').innerHTML=Array.from({length:46},(_,i)=>`<circle class="fl" cx="${(i*197)%1000-300}" cy="0" r="${1+i%3*.6}" style="animation-duration:${9+i%7}s;animation-delay:-${(i*2.7)%16}s"/>`).join('');
+
+const el=(t,txt,c)=>{const e=document.createElement(t);if(txt!=null)e.textContent=txt;if(c)e.className=c;return e};
+const title=(b,t)=>{const h=el('h2',t);h.tabIndex=-1;b.append(h)};
+const shake=e=>{e.classList.remove('shake');e.getBoundingClientRect();e.classList.add('shake')};
+function form(b,label,btn,check){
+ const f=el('form'),l=el('label',label),r=el('div',null,'row'),i=el('input'),m=el('p');
+ i.id='resp';l.htmlFor='resp';i.autocomplete='off';i.autocapitalize='none';i.spellcheck=false;i.enterKeyHint='go';m.id='msg';m.setAttribute('role','status');
+ r.append(i,el('button',btn));f.append(l,r,m);b.append(f);
+ f.onsubmit=e=>{e.preventDefault();const v=norm(i.value);if(!v)return;const no=check(v);if(no){m.textContent=no;shake(r);i.select()}};
+}
+function hints(b,H){
+   const hb=el('div'),k=el('button','Necesito una ayudita','b');
+   const show=()=>{hb.textContent='';H.slice(0,S.h).forEach(t=>hb.append(el('p',t,'hint')));k.hidden=S.h>=H.length;k.textContent=S.h?'Necesito otra':'Necesito una ayudita'};
+   k.type='button';k.onclick=()=>{S.h++;save();show()};show();b.append(hb,k);
+}
+function order(b){
+ if(!Array.isArray(S.o)||S.o.length!==5)S.o=P.map(p=>p.code);
+ const box=el('div',null,'ord'),m=el('p'),ok=el('button','Comprobar');let sel=-1;
+ box.setAttribute('role','group');box.setAttribute('aria-label','Letras para ordenar');m.id='msg';m.setAttribute('role','status');
+ const swap=(x,y)=>{[S.o[x],S.o[y]]=[S.o[y],S.o[x]];sel=-1;m.textContent='';save();paint()};
+ const paint=()=>{box.textContent='';S.o.forEach((c,i)=>{
+  const k=el('button',c.toUpperCase(),i===sel?'sel':'');k.type='button';k.dataset.i=i;k.setAttribute('aria-pressed',i===sel);
+  let x0=null,y0=0,moved=false;
+  k.onpointerdown=e=>{x0=e.clientX;y0=e.clientY;moved=false;k.setPointerCapture(e.pointerId)};
+  k.onpointermove=e=>{if(x0===null)return;const x=e.clientX-x0,y=e.clientY-y0;if(!moved&&Math.hypot(x,y)<9)return;moved=true;k.classList.add('drag');k.style.transform=`translate(${x}px,${y}px)`};
+  k.onpointerup=e=>{if(x0===null)return;x0=null;if(!moved)return;const t=document.elementFromPoint(e.clientX,e.clientY)?.closest('.ord button');k.classList.remove('drag');k.style.transform='';if(t&&t!==k)swap(i,+t.dataset.i)};
+  k.onpointercancel=()=>{x0=null;k.classList.remove('drag');k.style.transform=''};
+  k.onclick=()=>{if(moved){moved=false;return}if(sel<0){sel=i;paint();box.children[i].focus()}else if(sel===i){sel=-1;paint()}else swap(sel,i)};
+  box.append(k)})};
+ paint();ok.onclick=()=>{if(S.o.join('')==='mokka'){go({s:6,f:0,h:0});return}m.textContent='Todavía no. Cambia alguna letra y vuelve a comprobar.';shake(box)};
+ b.append(box,ok,m);
+}
+function go(o){Object.assign(S,o);save();draw(true)}
+function draw(move){
+ const b=$('stage'),won=S.s>=6;b.textContent='';
+ const lit=S.s<0?0:Math.min(5,S.s+(S.f?1:0)),n=5-lit;
+ document.querySelectorAll('.w').forEach(w=>{const i=+w.dataset.i;w.classList.toggle('on',i<lit);w.classList.toggle('now',S.s>=0&&i===lit)});
+ $('scene').classList.toggle('win',won);
+ $('left').textContent=S.s<0?'':won?'Todas las ventanas encendidas':n===0?'Ya no quedan ventanas por encender':n===1?'Queda 1 ventana por encender':`Quedan ${n} ventanas por encender`;
+ $('sign').hidden=won;
+ const L=won?[...'mokka']:P.slice(0,Math.max(0,S.s)).map(p=>p.code);
+ $('tiles').hidden=S.s<0||S.s===5;$('tiles').innerHTML=[0,1,2,3,4].map(i=>L[i]?`<span class="y">${L[i].toUpperCase()}</span>`:'<span></span>').join('');
+ $('tiles').setAttribute('aria-label','Letras conseguidas: '+(L.join(', ').toUpperCase()||'ninguna'));
+ if(S.s<0){
+  title(b,'Alejandro Gómez Ochoa, esta noche te toca jugar');
+  const u=el('ul',null,'poem');['Tu misión: descubrir las 5 letras clave y adivinar con ellas cuál es tu último regalo.','Resuelve cada acertijo, ve al sitio que esconde y busca su letra. Sin ella no se abre el siguiente.','Ojo: las letras salen desordenadas. Cuando tengas las cinco, te tocará ordenarlas.'].forEach(t=>u.append(el('li',t)));b.append(u);
+  const k=el('button','Empezar a jugar');k.onclick=()=>go({s:0,f:0,h:0});b.append(k);
+ }else if(won){
+  title(b,'¡Feliz Nochebuena, Alejandro!');
+  const u=el('ul',null,'poem');['Lo has conseguido. Y esa llave que tienes en la mano no es de juguete: es de verdad y es para ti.','Que te lleve muy lejos, que te traiga siempre de vuelta a casa y que nunca falte sitio dentro para los que te queremos.','Disfrútalo mucho, que te lo mereces. Y este, por favor, no lo rompas.'].forEach(t=>u.append(el('li',t)));b.append(u);
+ }else if(S.s===5){
+  title(b,'Ya tienes las cinco letras');
+  const u=el('p','Están desordenadas. Arrastra una letra sobre otra, o toca las dos, para cambiarlas de sitio. Cuando creas que lo tienes, comprueba.');u.style.cssText='font-size:17px;margin:8px 0 0';b.append(u);
+  order(b);
+  hints(b,['Empieza por M y termina por A.','Las dos K van juntas.']);
+ }else{
+  const p=P[S.s];
+  if(!S.f){
+   title(b,p.t);const u=el('ul',null,'poem');p.p.forEach(t=>u.append(el('li',t)));b.append(u);
+   form(b,p.q,'Probar',v=>{if(p.ok.test(v)){go({f:1});return}return p.near.test(v)?p.nm:'No es eso. Léelo otra vez, despacio.'});
+   hints(b,p.h);
+  }else{
+   title(b,p.f);const q=el('p',p.go);q.style.cssText='font-size:17px;margin:8px 0 14px';b.append(q);
+   form(b,'Letra clave del papel','Abrir',v=>{v=v.replace(/ /g,'');if(v===p.code||v==='comodin'){go({s:S.s+1,f:0,h:0});return}return'Esa no abre nada. ¿Seguro que has mirado bien?'});
+  }
+ }
+ if(move){scrollTo({top:0,behavior:'smooth'});b.querySelector('h2').focus({preventScroll:true})}
+}
+$('wins').onclick=e=>{const w=e.target.closest('.w');if(w&&!w.classList.contains('on')&&S.s>=0&&S.s<5){$('sign').scrollIntoView({block:'center',behavior:'smooth'});shake($('sign'))}};
+let arm=0;$('reset').onclick=e=>{const k=e.currentTarget;if(!arm){arm=1;k.textContent='¿Seguro? Toca otra vez para borrar el avance';setTimeout(()=>{arm=0;k.textContent='Empezar de cero'},4000);return}arm=0;k.textContent='Empezar de cero';go({s:-1,f:0,h:0,o:null})};
+draw();
+}</script></body></html>
